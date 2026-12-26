@@ -10,8 +10,8 @@ const JS_MULT = 1.08;
 const FEE_MULT = 1.25;
 const BAND = 2.68;
 const STEP_DAY = 0.88;
-const STEP_INIT = 0.64;
-const HEAD_ANCHOR = 0.2;
+const STEP_INIT = 0.576;
+const HEAD_ANCHOR = 0.25;
 const DAY_MS = 86400000;
 
 const gross = w => {
